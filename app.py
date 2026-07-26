@@ -1,10 +1,9 @@
+import os
 import aws_cdk as cdk
 from aws_cdk import (
     Stack,
     aws_s3 as s3,
     aws_lambda as _lambda,
-    aws_stepfunctions as sfn,
-    aws_stepfunctions_tasks as tasks,
     RemovalPolicy
 )
 from constructs import Construct
@@ -28,20 +27,12 @@ class ModernDataPipelineStack(Stack):
             code=_lambda.Code.from_asset("src/lambda")
         )
 
-        # 3. Step Function Task
-        lambda_task = tasks.LambdaInvoke(
-            self, "ExecuteDataProcessing",
-            lambda_function=processor_lambda,
-            output_path="$.Payload"
-        )
-
-        # 4. Step Function State Machine Workflow
-        sfn.StateMachine(
-            self, "DataPipelineWorkflow",
-            definition=lambda_task,
-            state_machine_name="LocalDataPipeline"
-        )
-
 app = cdk.App()
-ModernDataPipelineStack(app, "LocalDataPipelineStack")
+
+env = cdk.Environment(
+    account=os.getenv("CDK_DEFAULT_ACCOUNT", "000000000000"),
+    region=os.getenv("CDK_DEFAULT_REGION", "us-east-1")
+)
+
+ModernDataPipelineStack(app, "LocalDataPipelineStack", env=env)
 app.synth()
