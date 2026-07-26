@@ -1,0 +1,246 @@
+{
+  "/LocalDataPipelineStack": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "Kernel._Kernel_create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:61273)",
+        "Kernel.create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:52004)",
+        "KernelHost.processRequest (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:212822)",
+        "KernelHost.run (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:211877)",
+        "Immediate._onImmediate (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:211921)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/LocalDataPipelineStack/Custom::S3AutoDeleteObjectsCustomResourceProvider": [
+    {
+      "type": "aws:cdk:is-custom-resource-handler-customResourceProvider",
+      "data": true
+    }
+  ],
+  "/LocalDataPipelineStack/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:543 (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:5434)"
+      ]
+    }
+  ],
+  "/LocalDataPipelineStack/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:543 (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:5434)"
+      ]
+    }
+  ],
+  "/LocalDataPipelineStack/RawDataLakeBucket/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RawDataLakeBucket33783E46"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Bucket2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:61273)",
+        "Kernel.create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:52004)",
+        "KernelHost.processRequest (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:212822)",
+        "KernelHost.run (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:211877)",
+        "Immediate._onImmediate (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:211921)",
+        "...node internals..."
+      ]
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketAutoDeleteObjects"
+      }
+    }
+  ],
+  "/LocalDataPipelineStack/Custom::S3AutoDeleteObjectsCustomResourceProvider/Role": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomS3AutoDeleteObjectsCustomResourceProviderRole3B1BD092"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/LocalDataPipelineStack/Custom::S3AutoDeleteObjectsCustomResourceProvider/Handler": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomS3AutoDeleteObjectsCustomResourceProviderHandler9D90184F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/LocalDataPipelineStack/DataProcessorHandler/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "DataProcessorHandlerF05331D5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Function2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:61273)",
+        "Kernel.create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:52004)",
+        "KernelHost.processRequest (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:212822)",
+        "KernelHost.run (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:211877)",
+        "Immediate._onImmediate (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:211921)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/LocalDataPipelineStack/DataPipelineWorkflow/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "DataPipelineWorkflowA19AA628"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new StateMachine2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:61273)",
+        "Kernel.create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:52004)",
+        "KernelHost.processRequest (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:212822)",
+        "KernelHost.run (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:211877)",
+        "Immediate._onImmediate (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:211921)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/LocalDataPipelineStack/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:543 (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:69889)",
+        "Kernel.invoke (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:54294)"
+      ]
+    }
+  ],
+  "/LocalDataPipelineStack/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:543 (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:69889)",
+        "Kernel.invoke (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:54294)"
+      ]
+    }
+  ],
+  "/LocalDataPipelineStack/RawDataLakeBucket/Policy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RawDataLakeBucketPolicyE2C817C5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Bucket2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:61273)",
+        "Kernel.create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:52004)",
+        "KernelHost.processRequest (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:212822)"
+      ]
+    },
+    {
+      "type": "aws:cdk:analytics:mixin",
+      "data": {
+        "mixin": "aws-cdk-lib.aws_s3.mixins.BucketPolicyStatements"
+      }
+    }
+  ],
+  "/LocalDataPipelineStack/RawDataLakeBucket/AutoDeleteObjectsCustomResource/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RawDataLakeBucketAutoDeleteObjectsCustomResourceD267C2CF"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/LocalDataPipelineStack/DataProcessorHandler/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "DataProcessorHandlerServiceRoleD672153D"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Function2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:61273)",
+        "Kernel.create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:52004)",
+        "KernelHost.processRequest (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:212822)",
+        "KernelHost.run (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:211877)",
+        "Immediate._onImmediate (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:211921)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/LocalDataPipelineStack/DataPipelineWorkflow/Role/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "DataPipelineWorkflowRole03E3A391"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new StateMachine2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:61273)",
+        "Kernel.create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:52004)",
+        "KernelHost.processRequest (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:212822)",
+        "KernelHost.run (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:211877)",
+        "Immediate._onImmediate (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:211921)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/LocalDataPipelineStack/DataPipelineWorkflow/Role/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "DataPipelineWorkflowRoleDefaultPolicy95D20FC1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new StateMachine2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (/private/var/folders/yq/njqfhbyd6szcmdwsgqhkjdzm0000gn/T/tmp7z_7_emr/lib/program.js:1:61273)"
+      ]
+    }
+  ]
+}

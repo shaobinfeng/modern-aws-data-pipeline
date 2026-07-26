@@ -1,0 +1,12 @@
+# AWS Infrastructure & SDK
+aws-cdk-lib>=2.100.0
+constructs>=10.0.0
+boto3>=1.30.0
+awscli-local>=0.21.0
+
+# Data Science & Analytics Stack
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Testing & Quality
+pytest>=7.0.0
