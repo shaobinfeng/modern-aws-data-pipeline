@@ -1,4 +1,8 @@
+https://gemini.google.com/app/07919cb35aa646f8
+
 # Modern AWS Data & Cloud Engineering Local Workspace
+
+
 
 This repository contains a full setup for developing and testing AWS Cloud, Data Engineering, and Serverless architectures locally using Docker, LocalStack, and AWS CDK.
 
